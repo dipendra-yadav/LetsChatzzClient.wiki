@@ -1,4 +1,4 @@
- * I started with Dynamic web application, ng-app configuration(for module+routing) ..then written ng-controller configuration.
+ * I started with Dynamic web application, ng-app configuration(for module+routing) ..moved on to ng-controller configuration.
  *   Views are written in .html
 
  
